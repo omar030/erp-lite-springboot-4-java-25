@@ -1,0 +1,5 @@
+description = 'ERP Domain - Entities and domain logic'
+
+dependencies {
+    implementation project(':erp-common')
+}
